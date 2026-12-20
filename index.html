@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#141920">
   <meta name="description" content="DB-Concrete — Licensed California concrete contractor (CA Lic #1120387). Architectural concrete steps, retaining walls, driveways, drainage, excavation &amp; grading in Patterson, San Jose, and the Bay Area.">
   <title>DB-Concrete | Licensed Concrete Contractor · California</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141920' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='32' y='40' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='900' fill='%23f59e0b' text-anchor='middle'%3EDB%3C/text%3E%3Crect x='12' y='47' width='40' height='5' rx='2' fill='%23f8fafc'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23141920' stroke='%23f59e0b' stroke-width='3'/%3E%3Cline x1='32' y1='6' x2='32' y2='58' stroke='%23f8fafc' stroke-width='2.5'/%3E%3Cline x1='6' y1='32' x2='58' y2='32' stroke='%23f8fafc' stroke-width='2.5'/%3E%3Ctext x='19' y='26' font-family='Arial,sans-serif' font-size='18' font-weight='900' fill='%23f8fafc' text-anchor='middle'%3ED%3C/text%3E%3Ctext x='45' y='50' font-family='Arial,sans-serif' font-size='18' font-weight='900' fill='%23f59e0b' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
   <style>
     :root {
       --bg: #f3f4f6;
@@ -72,32 +72,69 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      min-height: 66px;
+      min-height: 68px;
+      padding: 4px 0;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 10px;
       min-height: 44px;
+      min-width: 0;
       font-weight: 900;
-      letter-spacing: 0.04em;
-      font-size: 1.12rem;
-      flex-shrink: 0;
+      letter-spacing: 0.03em;
+      font-size: 1.08rem;
+      flex-shrink: 1;
     }
-    .brand svg { width: 40px; height: 40px; flex-shrink: 0; }
+    .brand-logo-wrap {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 1.5px solid var(--accent);
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .brand-logo-wrap svg {
+      width: 100%;
+      height: 100%;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .brand-name {
+      line-height: 1.1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .brand-sub {
       display: block;
-      font-size: 0.68rem;
+      font-size: 0.65rem;
       font-weight: 700;
       color: #fcd34d;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
-      line-height: 1.15;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .header-right {
       display: flex;
       align-items: center;
       gap: 8px;
+      flex-shrink: 0;
     }
     .lang-switch {
       display: inline-flex;
@@ -117,10 +154,7 @@
       font-weight: 800;
       cursor: pointer;
     }
-    .lang-btn.is-active {
-      background: var(--accent);
-      color: #111827;
-    }
+    .lang-btn.is-active { background: var(--accent); color: #111827; }
     .nav-toggle {
       display: inline-flex;
       align-items: center;
@@ -133,11 +167,7 @@
       color: #ffffff;
       cursor: pointer;
     }
-    .nav-desktop {
-      display: none;
-      align-items: center;
-      gap: 4px;
-    }
+    .nav-desktop { display: none; align-items: center; gap: 4px; }
     .nav-desktop a {
       display: inline-flex;
       align-items: center;
@@ -149,11 +179,7 @@
       color: #e2e8f0;
     }
     .nav-desktop a:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
-    .nav-desktop a.nav-cta {
-      background: var(--accent);
-      color: #111827;
-      margin-left: 4px;
-    }
+    .nav-desktop a.nav-cta { background: var(--accent); color: #111827; margin-left: 4px; }
     .nav-desktop a.nav-cta:hover { background: #fbbf24; }
     .nav-mobile {
       display: none;
@@ -217,18 +243,12 @@
 
     /* Hero */
     .hero {
-      background:
-        linear-gradient(135deg, #0e1319 0%, #1d2633 65%, #273244 100%);
+      background: linear-gradient(135deg, #0e1319 0%, #1d2633 65%, #273244 100%);
       color: #ffffff;
       padding: 36px 0 42px;
       border-bottom: 1px solid #334155;
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
     .hero-badge {
       display: inline-flex;
       align-items: center;
@@ -252,18 +272,9 @@
       font-weight: 900;
     }
     .hero h1 span { color: var(--accent); }
-    .hero p {
-      margin: 0 0 20px;
-      color: #cbd5e1;
-      font-size: 1.02rem;
-      max-width: 56ch;
-    }
+    .hero p { margin: 0 0 20px; color: #cbd5e1; font-size: 1.02rem; max-width: 56ch; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-    .hero-trust {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-    }
+    .hero-trust { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .trust-pill {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(148, 163, 184, 0.25);
@@ -282,12 +293,7 @@
       box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
       aspect-ratio: 4 / 3;
     }
-    .hero-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 42%;
-    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
     .hero-media-cap {
       position: absolute;
       left: 0;
@@ -301,10 +307,10 @@
     }
 
     /* Missing media graceful fallback */
-    .img-fallback {
+    .media-fallback {
       width: 100%;
       height: 100%;
-      min-height: 200px;
+      min-height: 220px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -316,13 +322,16 @@
       font-size: 0.86rem;
       gap: 6px;
     }
-    .img-fallback strong { color: #fcd34d; }
-    .img-fallback code {
-      background: rgba(255, 255, 255, 0.1);
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-size: 0.82rem;
+    .media-fallback strong { color: #fcd34d; }
+    .media-fallback code {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      padding: 3px 9px;
+      border-radius: 5px;
+      font-size: 0.84rem;
+      color: #ffffff;
     }
+    .media-fallback small { color: #cbd5e1; max-width: 34ch; }
 
     /* Sections */
     .section { padding: 40px 0; }
@@ -341,11 +350,7 @@
       color: var(--accent-dark);
       margin-bottom: 5px;
     }
-    .section-head h2 {
-      margin: 0 0 8px;
-      font-size: clamp(1.45rem, 3.6vw, 2rem);
-      line-height: 1.15;
-    }
+    .section-head h2 { margin: 0 0 8px; font-size: clamp(1.45rem, 3.6vw, 2rem); line-height: 1.15; }
     .section-head p { margin: 0; color: var(--ink-soft); max-width: 66ch; }
 
     /* Cards & Services */
@@ -395,11 +400,7 @@
       font-size: 0.86rem;
       cursor: pointer;
     }
-    .filter-btn.is-active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: var(--accent);
-    }
+    .filter-btn.is-active { background: var(--primary); border-color: var(--primary); color: var(--accent); }
     .project-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
     .project-photo-btn {
       display: block;
@@ -413,12 +414,7 @@
       position: relative;
       border-bottom: 1px solid var(--border);
     }
-    .project-photo-btn img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.25s ease;
-    }
+    .project-photo-btn img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease; }
     .project-photo-btn:hover img { transform: scale(1.03); }
     .photo-badge {
       position: absolute;
@@ -460,12 +456,7 @@
       align-items: center;
       justify-content: center;
     }
-    .video-frame video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      background: #0f1319;
-    }
+    .video-frame video { width: 100%; height: 100%; object-fit: cover; background: #0f1319; }
     .video-body { padding: 14px 16px 16px; }
     .video-body h3 { margin: 0 0 5px; font-size: 1.02rem; }
     .video-body p { margin: 0; font-size: 0.9rem; color: var(--ink-soft); }
@@ -647,13 +638,7 @@
       gap: 12px;
     }
     .lightbox.is-open { display: flex; }
-    .lightbox img {
-      max-width: 100%;
-      max-height: 76vh;
-      border-radius: var(--radius-sm);
-      border: 2px solid #475569;
-      object-fit: contain;
-    }
+    .lightbox img { max-width: 100%; max-height: 76vh; border-radius: var(--radius-sm); border: 2px solid #475569; object-fit: contain; }
     .lightbox-cap { color: #f8fafc; font-size: 0.94rem; font-weight: 600; text-align: center; max-width: 68ch; }
     .lightbox-close {
       position: fixed;
@@ -678,7 +663,9 @@
       font-size: 0.86rem;
       border-top: 3px solid var(--accent);
     }
-    .footer-inner { display: flex; flex-direction: column; gap: 8px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 12px; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; }
+    .footer-brand .brand-logo-wrap { width: 40px; height: 40px; }
     .footer-inner strong { color: #ffffff; }
 
     /* Toast */
@@ -734,8 +721,9 @@
       .no-print, .site-header, main, .site-footer, .toast, .lightbox { display: none !important; }
       #printReport { display: block !important; width: 100%; color: #000000 !important; }
       .pr-header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #111827; padding-bottom: 10px; margin-bottom: 14px; gap: 16px; }
-      .pr-brand { display: flex; align-items: center; gap: 10px; }
-      .pr-brand svg { width: 46px; height: 46px; }
+      .pr-brand { display: flex; align-items: center; gap: 12px; }
+      .pr-logo-box { width: 56px; height: 56px; flex-shrink: 0; border: 1.5px solid #111827; border-radius: 6px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #ffffff; }
+      .pr-logo-box img, .pr-logo-box svg { width: 100%; height: 100%; object-fit: contain; }
       .pr-brand h1 { margin: 0; font-size: 18pt; line-height: 1.1; }
       .pr-brand p { margin: 2px 0 0; font-size: 9pt; color: #334155; }
       .pr-meta { text-align: right; font-size: 9pt; }
@@ -763,14 +751,12 @@
   <header class="site-header no-print">
     <div class="container header-inner">
       <a href="#home" class="brand" aria-label="DB-Concrete Home">
-        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="64" height="64" rx="10" fill="#0f1319" stroke="#f59e0b" stroke-width="3.5"/>
-          <text x="32" y="39" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" fill="#f59e0b" text-anchor="middle" letter-spacing="-1">DB</text>
-          <rect x="12" y="47" width="40" height="5" rx="2" fill="#f8fafc"/>
-        </svg>
-        <span>
-          <span>DB-CONCRETE</span>
-          <span class="brand-sub">CA Lic #1120387</span>
+        <span class="brand-logo-wrap">
+          <img src="./cpanelimage.png" alt="DB-Concrete Logo" class="brand-logo-img" data-logo-fallback="1">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">DB-CONCRETE</span>
+          <span class="brand-sub">Elevating Construction Standards · Lic #1120387</span>
         </span>
       </a>
 
@@ -1021,7 +1007,7 @@
           </article>
         </div>
 
-        <!-- Videos -->
+        <!-- Videos (filenames match uploaded files: 283766.mp4 & 283776.mp4) -->
         <div class="section-head" style="margin-top:32px; margin-bottom:14px;">
           <span class="eyebrow" data-i18n="vidEyebrow">On-Site Footage</span>
           <h2 style="font-size:1.45rem;" data-i18n="vidTitle">Real Jobsite Videos</h2>
@@ -1029,9 +1015,9 @@
 
         <div class="video-grid">
           <article class="card video-card">
-            <div class="video-frame">
+            <div class="video-frame" data-video-box="283766.mp4">
               <video controls muted playsinline preload="metadata" poster="./283765.jpg">
-                <source src="./video_2.mp4" type="video/mp4">
+                <source src="./283766.mp4" type="video/mp4" data-video-fallback="283766.mp4">
                 Your browser does not support HTML5 video.
               </video>
             </div>
@@ -1042,9 +1028,9 @@
           </article>
 
           <article class="card video-card">
-            <div class="video-frame">
+            <div class="video-frame" data-video-box="283776.mp4">
               <video controls muted playsinline preload="metadata">
-                <source src="./video_1.mp4" type="video/mp4">
+                <source src="./283776.mp4" type="video/mp4" data-video-fallback="283776.mp4">
                 Your browser does not support HTML5 video.
               </video>
             </div>
@@ -1411,7 +1397,15 @@
 
   <footer class="site-footer no-print">
     <div class="container footer-inner">
-      <div><strong>DB-CONCRETE</strong> · CA Lic #1120387 · 1340 Thoroughbred Street, Patterson, CA 95363 · (669) 234-9473</div>
+      <div class="footer-brand">
+        <span class="brand-logo-wrap">
+          <img src="./cpanelimage.png" alt="DB-Concrete Logo" class="brand-logo-img" data-logo-fallback="1">
+        </span>
+        <div>
+          <strong>DB-CONCRETE</strong> · Elevating Construction Standards<br>
+          <span>CA Lic #1120387 · 1340 Thoroughbred Street, Patterson, CA 95363 · (669) 234-9473</span>
+        </div>
+      </div>
       <div>© <span id="footerYear"></span> DB-Concrete · db-concrete.lat</div>
     </div>
   </footer>
@@ -1435,6 +1429,8 @@
 
       const SITE_CONFIG = {
         brandName: 'DB-CONCRETE',
+        tagline: 'Elevating Construction Standards',
+        logoSrc: './cpanelimage.png', // Logo file already inside alberqueros/db-concrete
         license: 'CA Lic #1120387',
         address: '1340 Thoroughbred Street, Patterson, CA 95363',
         phoneDisplay: '(669) 234-9473',
@@ -1451,6 +1447,17 @@
           '4500': 230
         }
       };
+
+      const FALLBACK_LOGO_SVG =
+        '<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DB-Concrete Logo">' +
+        '<rect width="64" height="64" rx="6" fill="#141920"/>' +
+        '<line x1="32" y1="6" x2="32" y2="58" stroke="#f8fafc" stroke-width="2.5"/>' +
+        '<line x1="6" y1="32" x2="58" y2="32" stroke="#f8fafc" stroke-width="2.5"/>' +
+        '<text x="19" y="26" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="900" fill="#f8fafc" text-anchor="middle">D</text>' +
+        '<text x="45" y="50" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="900" fill="#f59e0b" text-anchor="middle">B</text>' +
+        '<rect x="13" y="42" width="12" height="4" fill="#94a3b8"/>' +
+        '<rect x="39" y="18" width="12" height="4" fill="#94a3b8"/>' +
+        '</svg>';
 
       const STORAGE_KEY = 'db_concrete_ca_draft_v1';
       const HISTORY_KEY = 'db_concrete_ca_history_v1';
@@ -1518,7 +1525,10 @@
           cfTitle: 'Quick WhatsApp Quote Request', cfName: 'Name *', phYourName: 'Your name', cfPhone: 'Phone *', cfCity: 'City', phCity: 'Patterson, San Jose...', cfService: 'Project Type', cfMsg: 'Project Details / Dimensions *', phMsg: 'Tell us approximate length/width, slope, or timeline...',
           cfSubmit: 'Send Request on WhatsApp', cfCall: 'Call Now', cfCopy: 'Copy Message',
           savedPrefix: 'Saved locally', noStorage: 'Storage unavailable', warnZero: 'Enter dimensions greater than 0 to calculate cubic yards.',
-          contactErr: 'Please enter your name, phone number, and project details.', missingPhoto: 'Photo file not found in folder'
+          contactErr: 'Please enter your name, phone number, and project details.',
+          missingPhoto: 'Photo file not found in same folder as index.html',
+          missingVideo: 'Video file not found in same folder as index.html',
+          uploadHint: 'Upload this exact file name to the root of alberqueros/db-concrete.'
         },
         es: {
           navHome: 'Inicio', navServices: 'Servicios', navProjects: 'Proyectos', navProcess: 'Proceso', navContact: 'Contacto', navQuote: 'Cotizar Gratis',
@@ -1581,7 +1591,10 @@
           cfTitle: 'Solicitud Rápida por WhatsApp', cfName: 'Nombre *', phYourName: 'Tu nombre', cfPhone: 'Teléfono *', cfCity: 'Ciudad', phCity: 'Patterson, San Jose...', cfService: 'Tipo de Proyecto', cfMsg: 'Detalles / Medidas *', phMsg: 'Largo/ancho aproximado, pendiente o fecha tentativa...',
           cfSubmit: 'Enviar por WhatsApp', cfCall: 'Llamar Ahora', cfCopy: 'Copiar Mensaje',
           savedPrefix: 'Guardado local', noStorage: 'Sin almacenamiento', warnZero: 'Ingresa medidas mayores a 0 para calcular yardas.',
-          contactErr: 'Completa nombre, teléfono y detalles del proyecto.', missingPhoto: 'No se encontró la imagen en la carpeta'
+          contactErr: 'Completa nombre, teléfono y detalles del proyecto.',
+          missingPhoto: 'No se encontró la foto junto a index.html',
+          missingVideo: 'No se encontró el video junto a index.html',
+          uploadHint: 'Sube este archivo con el mismo nombre exacto a la raíz de alberqueros/db-concrete.'
         }
       };
 
@@ -1627,15 +1640,49 @@
         clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('is-visible'), 2700);
       }
 
-      /* Missing Image Graceful Fallback */
-      function initImageFallbacks() {
+      /* Logo fallback: uses cpanelimage.png first, swaps cleanly to DB quadrant SVG if unavailable */
+      function attachLogoFallback(img) {
+        if (!img) return;
+        const swap = () => {
+          const parent = img.parentNode;
+          if (parent) parent.innerHTML = FALLBACK_LOGO_SVG;
+        };
+        if (img.complete && img.naturalWidth === 0) {
+          swap();
+        } else {
+          img.addEventListener('error', swap, { once: true });
+        }
+      }
+
+      function initMediaFallbacks() {
+        document.querySelectorAll('img[data-logo-fallback]').forEach(attachLogoFallback);
+
         document.querySelectorAll('img[data-fallback]').forEach((img) => {
           img.addEventListener('error', () => {
             const fname = img.dataset.fallback || img.getAttribute('src');
             const box = document.createElement('div');
-            box.className = 'img-fallback';
-            box.innerHTML = '<strong>DB-Concrete</strong><span>' + esc(T[currentLang].missingPhoto) + ':</span><code>' + esc(fname) + '</code>';
+            box.className = 'media-fallback';
+            box.innerHTML =
+              '<strong>DB-CONCRETE</strong>' +
+              '<span>' + esc(T[currentLang].missingPhoto) + ':</span>' +
+              '<code>' + esc(fname) + '</code>' +
+              '<small>' + esc(T[currentLang].uploadHint) + '</small>';
             if (img.parentNode) img.parentNode.replaceChild(box, img);
+          }, { once: true });
+        });
+
+        document.querySelectorAll('source[data-video-fallback]').forEach((srcEl) => {
+          srcEl.addEventListener('error', () => {
+            const fname = srcEl.dataset.videoFallback;
+            const frame = srcEl.closest('.video-frame');
+            if (!frame) return;
+            frame.innerHTML =
+              '<div class="media-fallback">' +
+              '<strong>DB-CONCRETE VIDEO</strong>' +
+              '<span>' + esc(T[currentLang].missingVideo) + ':</span>' +
+              '<code>' + esc(fname) + '</code>' +
+              '<small>' + esc(T[currentLang].uploadHint) + '</small>' +
+              '</div>';
           }, { once: true });
         });
       }
@@ -1836,8 +1883,8 @@
 
         const netYd = Math.max(0, cuFt / 27);
         const grossYd = netYd * (1 + state.waste / 100);
-        const bags80 = grossYd > 0 ? Math.ceil(grossYd * 45) : 0; // ~0.60 cu ft/bag
-        const bags60 = grossYd > 0 ? Math.ceil(grossYd * 60) : 0; // ~0.45 cu ft/bag
+        const bags80 = grossYd > 0 ? Math.ceil(grossYd * 45) : 0;
+        const bags60 = grossYd > 0 ? Math.ceil(grossYd * 60) : 0;
 
         const concreteCost = grossYd * state.priceYd;
         let laborCost = 0, laborDesc = currentLang === 'es' ? 'Mano de obra' : 'Labor';
@@ -1915,11 +1962,13 @@
         $('printReport').innerHTML = `
           <div class="pr-header">
             <div class="pr-brand">
-              <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="10" fill="#141920" stroke="#f59e0b" stroke-width="3.5"/><text x="32" y="39" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="900" fill="#f59e0b" text-anchor="middle">DB</text><rect x="12" y="47" width="40" height="5" rx="2" fill="#ffffff"/></svg>
+              <div class="pr-logo-box">
+                <img src="${esc(SITE_CONFIG.logoSrc)}" alt="DB-Concrete Logo" id="prLogoImg">
+              </div>
               <div>
                 <h1>${esc(SITE_CONFIG.brandName)}</h1>
-                <p>${esc(SITE_CONFIG.license)} · ${esc(SITE_CONFIG.address)}</p>
-                <p>Tel/WhatsApp: ${esc(SITE_CONFIG.phoneDisplay)} · ${esc(SITE_CONFIG.domain)}</p>
+                <p>${esc(SITE_CONFIG.tagline)} · ${esc(SITE_CONFIG.license)}</p>
+                <p>${esc(SITE_CONFIG.address)} · ${esc(SITE_CONFIG.phoneDisplay)}</p>
               </div>
             </div>
             <div class="pr-meta">
@@ -1991,8 +2040,9 @@
             <div class="pr-sig-line"><strong>${es ? 'Firma del Cliente' : 'Client Approval'}</strong><br>${esc(state.clientName || (es ? 'Nombre y firma' : 'Name & Signature'))}</div>
             <div class="pr-sig-line"><strong>${esc(SITE_CONFIG.brandName)}</strong><br>${esc(SITE_CONFIG.license)}</div>
           </div>
-          <div class="pr-footer">${esc(SITE_CONFIG.brandName)} · ${esc(SITE_CONFIG.address)} · ${esc(SITE_CONFIG.phoneDisplay)} · ${esc(es ? SITE_CONFIG.hoursEs : SITE_CONFIG.hoursEn)}</div>
+          <div class="pr-footer">${esc(SITE_CONFIG.brandName)} · ${esc(SITE_CONFIG.address)} · ${esc(SITE_CONFIG.phoneDisplay)} · ${esc(es ? SITE_CONFIG.hoursEs : SITE_CONFIG.hoursEn)} · ${esc(SITE_CONFIG.domain)}</div>
         `;
+        attachLogoFallback($('prLogoImg'));
       }
 
       /* History */
@@ -2184,7 +2234,7 @@
 
       /* Init */
       $('footerYear').textContent = String(new Date().getFullYear());
-      initImageFallbacks();
+      initMediaFallbacks();
       initNav();
       initGallery();
       initCalculator();
