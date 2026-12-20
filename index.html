@@ -3,15 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DB Concrete | Elevating Construction Standards</title>
-  <meta name="description" content="Residential and commercial concrete services in Patterson and the Bay Area, CA. Licensed, bonded & insured (CA Lic #1120387).">
+  <title>DB Concrete | Concrete Contractor in Patterson, CA</title>
+  <meta name="description" content="Driveways, patios, foundations and colored concrete in Patterson, CA and the Bay Area. Residential and commercial concrete. Get a free estimate.">
+  <link rel="canonical" href="https://db-concrete.lat/">
+  <meta name="theme-color" content="#121212">
+
+  <!-- Social / WhatsApp link preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DB Concrete">
+  <meta property="og:title" content="DB Concrete | Concrete Contractor in Patterson, CA">
+  <meta property="og:description" content="Driveways, patios, foundations and colored concrete in Patterson, CA and the Bay Area. Get a free estimate.">
+  <meta property="og:url" content="https://db-concrete.lat/">
+  <meta property="og:image" content="https://db-concrete.lat/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DB Concrete, concrete contractor in Patterson, CA and the Bay Area">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DB Concrete | Concrete Contractor in Patterson, CA">
+  <meta name="twitter:description" content="Driveways, patios, foundations and colored concrete in Patterson, CA and the Bay Area. Get a free estimate.">
+  <meta name="twitter:image" content="https://db-concrete.lat/og-image.jpg">
+
   <style>
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
-
     html, body {
       width: 100%;
       height: 100%;
@@ -19,7 +37,6 @@
       background-color: #121212;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-
     iframe {
       position: fixed;
       top: 0;
@@ -30,17 +47,15 @@
       border: none;
       z-index: 1;
     }
-
     .floating-actions {
       position: fixed;
       right: 18px;
-      bottom: 22px;
+      bottom: calc(22px + env(safe-area-inset-bottom));
       display: flex;
       flex-direction: column;
       gap: 12px;
       z-index: 9999;
     }
-
     .fab-btn {
       display: inline-flex;
       align-items: center;
@@ -56,38 +71,42 @@
       box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-
     .fab-btn:hover,
     .fab-btn:active {
       transform: translateY(-2px) scale(1.03);
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
     }
-
     .fab-whatsapp {
       background-color: #25D366;
     }
-
     .fab-call {
       background-color: #F59E0B;
       color: #111111;
     }
-
     .fab-btn svg {
       width: 20px;
       height: 20px;
       flex-shrink: 0;
     }
-
-    @media (max-width: 480px) {
+    /* Mobile: icon-only circles so the buttons stop covering the hero phone number and quote button */
+    @media (max-width: 640px) {
       .floating-actions {
         right: 14px;
-        bottom: 18px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
         gap: 10px;
       }
-
       .fab-btn {
-        padding: 12px 14px;
-        font-size: 13px;
+        width: 54px;
+        height: 54px;
+        padding: 0;
+        border-radius: 50%;
+      }
+      .fab-btn span {
+        display: none;
+      }
+      .fab-btn svg {
+        width: 26px;
+        height: 26px;
       }
     }
   </style>
