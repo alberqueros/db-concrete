@@ -1,631 +1,839 @@
-```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Primary SEO Meta Tags -->
-    <title>DB Concrete | Retaining Walls & Concrete Contractors in Patterson, CA & Bay Area</title>
-    <meta name="description" content="Licensed concrete contractor in Patterson, CA serving the entire Bay Area. Specializing in steel H-beam retaining walls, custom concrete stairs, driveways, patios, and foundations. Lic# 1120387. Get a free quote!">
-    <meta name="keywords" content="concrete contractor Patterson CA, Bay Area retaining walls, steel beam retaining wall, concrete stairs lighting, driveway contractor California, DB Concrete, Cesar Mora concrete, Lic 1120387">
-    <meta name="author" content="DB Concrete">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph / Social SEO -->
-    <meta property="og:title" content="DB Concrete | Elevating Construction Standards">
-    <meta property="og:description" content="Expert concrete services & structural retaining walls serving Patterson, CA and the entire Bay Area. Call 669-234-9473 for a free estimate.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://db-concrete.com">
-    
-    <!-- Google Maps Local SEO Schema (JSON-LD Structured Data) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ConcreteContractor",
-      "name": "DB Concrete",
-      "alternateName": "DB-Concrete",
-      "description": "Licensed California concrete contractor specializing in structural retaining walls, architectural concrete stairs, pavers, driveways, and foundations serving Patterson, CA and the Bay Area.",
-      "url": "https://db-concrete.com",
-      "telephone": "+1-669-234-9473",
-      "email": "Cesar@db-concrete.com",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1340 Thoroughbred Street",
-        "addressLocality": "Patterson",
-        "addressRegion": "CA",
-        "postalCode": "95363",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 37.4716,
-        "longitude": -121.1297
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "17:00"
-        }
-      ],
-      "areaServed": [
-        { "@type": "City", "name": "Patterson" },
-        { "@type": "City", "name": "San Jose" },
-        { "@type": "City", "name": "Fremont" },
-        { "@type": "City", "name": "Oakland" },
-        { "@type": "City", "name": "San Francisco" },
-        { "@type": "City", "name": "Livermore" },
-        { "@type": "City", "name": "Pleasanton" },
-        { "@type": "City", "name": "Modesto" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "California State License Board (CSLB)",
-        "name": "Lic# 1120387"
-      }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DB Concrete | Elevating Construction Standards | Bay Area & San Jose, CA</title>
+  <meta name="description" content="Licensed, bonded & insured concrete contractor (CA Lic #1120387) serving San Jose, Patterson, Tracy, Modesto & the Bay Area. Driveways, architectural stairs, slabs, retaining walls & outdoor kitchens." />
+  <meta name="keywords" content="concrete contractor San Jose CA, concrete Patterson CA, driveways, stamped concrete, retaining walls, foundations, outdoor kitchens, CSLB 1120387" />
+  <meta property="og:title" content="DB Concrete | Elevating Construction Standards" />
+  <meta property="og:description" content="Residential & Commercial Concrete in San Jose, Patterson & Bay Area. CA Lic #1120387. Free Estimates." />
+  <meta property="og:image" content="https://db-concrete.lat/og-image.jpg" />
+  <meta property="og:url" content="https://db-concrete.lat/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+
+  <!-- Local Business SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ConcreteContractor",
+    "name": "DB Concrete",
+    "image": "https://db-concrete.lat/og-image.jpg",
+    "url": "https://db-concrete.lat/",
+    "telephone": "+1-669-234-9473",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1340 Thoroughbred Street",
+      "addressLocality": "Patterson",
+      "addressRegion": "CA",
+      "postalCode": "95363",
+      "addressCountry": "US"
+    },
+    "areaServed": ["San Jose", "Patterson", "Tracy", "Modesto", "Livermore", "Santa Clara", "Sunnyvale", "Bay Area", "Central Valley"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "07:00",
+      "closes": "19:00"
     }
-    </script>
+  }
+  </script>
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #131a22;
+      --surface-2: #1a232e;
+      --border: #263241;
+      --text: #f3f6fa;
+      --muted: #9aa7b6;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --wa: #22c55e;
+      --wa-hover: #16a34a;
+      --radius: 14px;
+    }
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        concrete: {
-                            950: '#0a0a0a',
-                            900: '#141414',
-                            800: '#222222',
-                            700: '#333333',
-                            400: '#a3a3a3',
-                            200: '#e5e5e5',
-                            100: '#f5f5f5',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 76px;
+    }
 
-    <style>
-        /* Custom subtle architectural grid background */
-        .bg-grid-pattern {
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-    </style>
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 15, 20, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      font-size: 1.15rem;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+    .brand span small {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--accent); color: #0b0f14; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-wa { background: var(--wa); color: #06210f; }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { background: var(--surface-2); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 72px 0 56px;
+      background:
+        linear-gradient(180deg, rgba(11,15,20,0.82) 0%, rgba(11,15,20,0.96) 100%),
+        url('283765.jpg') center/cover no-repeat;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      line-height: 1.1;
+      font-weight: 900;
+      max-width: 780px;
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.08rem;
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    /* Trust Bar */
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .trust-item {
+      background: rgba(19, 26, 34, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .trust-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-head {
+      margin-bottom: 32px;
+      max-width: 680px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .section-head p { color: var(--muted); }
+
+    /* Services */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+
+    /* Calculator */
+    .calc-wrap {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .calc-result {
+      background: linear-gradient(160deg, #16202c 0%, #0f151d 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .metric {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .metric span { display: block; font-size: 0.78rem; color: var(--muted); }
+    .metric strong { font-size: 1.55rem; color: var(--accent); }
+    .calc-note { font-size: 0.8rem; color: var(--muted); }
+
+    /* Filters & Gallery */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent);
+      color: #0b0f14;
+      border-color: var(--accent);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      aspect-ratio: 4 / 3;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 12px 14px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.85));
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .gallery-item.hide { display: none; }
+
+    /* Videos */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .video-card video {
+      width: 100%;
+      max-height: 420px;
+      background: #000;
+    }
+    .video-card div { padding: 12px 16px; font-size: 0.9rem; font-weight: 600; }
+
+    /* Service Areas */
+    .areas-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tag {
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: #dbe4ee;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Mobile Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      display: none;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px 14px;
+      background: rgba(11, 15, 20, 0.96);
+      border-top: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.92);
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 85vh;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      font-size: 2rem;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .calc-wrap, .areas-box { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .mobile-bar { display: grid; }
+    }
+  </style>
 </head>
-<body class="bg-concrete-950 text-white font-sans antialiased selection:bg-white selection:text-concrete-950">
+<body>
 
-    <!-- ==================== NAVIGATION ==================== -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-concrete-950/90 backdrop-blur-md border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                
-                <!-- Brand Logo (Inline SVG matching DB Concrete Geometric Logo) -->
-                <a href="#" class="flex items-center gap-3 group" aria-label="DB Concrete Home">
-                    <div class="w-11 h-11 flex-shrink-0">
-                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
-                            <!-- Outer Border -->
-                            <rect x="4" y="4" width="92" height="92" stroke="#9CA3AF" stroke-width="4" fill="#111111"/>
-                            <!-- Top Right Box -->
-                            <rect x="58" y="4" width="38" height="34" stroke="#9CA3AF" stroke-width="3.5" fill="#1A1A1A"/>
-                            <!-- Bottom Left Box -->
-                            <rect x="4" y="62" width="34" height="34" stroke="#9CA3AF" stroke-width="3.5" fill="#1A1A1A"/>
-                            <!-- Inner D -->
-                            <text x="18" y="52" fill="#E5E7EB" font-family="Inter, sans-serif" font-weight="800" font-size="40">D</text>
-                            <!-- Inner B -->
-                            <text x="53" y="84" fill="#E5E7EB" font-family="Inter, sans-serif" font-weight="800" font-size="40">B</text>
-                        </svg>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-lg font-extrabold tracking-widest leading-none text-white">DB CONCRETE</span>
-                        <span class="text-[9px] font-medium tracking-[0.22em] text-concrete-400 mt-1">ELEVATING STANDARDS</span>
-                    </div>
-                </a>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <img src="logo.jpg" alt="DB Concrete Logo" />
+        <span>DB CONCRETE <small>CA Lic #1120387</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#projects">Projects</a>
+        <a href="#areas">Service Areas</a>
+      </nav>
+      <a href="tel:6692349473" class="btn btn-primary">Call (669) 234-9473</a>
+    </div>
+  </header>
 
-                <!-- Desktop Menu -->
-                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-concrete-400">
-                    <a href="#services" class="hover:text-white transition-colors">Services</a>
-                    <a href="#projects" class="hover:text-white transition-colors">Projects</a>
-                    <a href="#seo-areas" class="hover:text-white transition-colors">Service Areas</a>
-                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-                </nav>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">Licensed &bull; Bonded &bull; Insured &bull; Bay Area &amp; Central Valley</div>
+      <h1>Elevating <span>Construction Standards</span> in Concrete.</h1>
+      <p>Precision driveways, architectural stairs, foundations, retaining walls, and outdoor living spaces built for San Jose, Patterson, and surrounding California communities.</p>
+      <div class="hero-actions">
+        <a href="#calculator" class="btn btn-primary">Instant Concrete Estimate</a>
+        <a href="https://wa.me/16692349473?text=Hi%20DB%20Concrete%2C%20I%20would%20like%20a%20free%20estimate%20for%20my%20project." target="_blank" rel="noopener" class="btn btn-wa">Free Quote via WhatsApp</a>
+        <a href="#projects" class="btn btn-outline">View Our Work</a>
+      </div>
 
-                <!-- CTA Phone & Button -->
-                <div class="flex items-center gap-3">
-                    <a href="tel:6692349473" class="hidden sm:flex items-center gap-2 text-sm font-semibold text-white hover:text-concrete-200 transition-colors">
-                        <i class="fa-solid fa-phone text-xs text-concrete-400"></i>
-                        669-234-9473
-                    </a>
-                    <a href="#contact" class="bg-white text-concrete-950 hover:bg-concrete-200 px-4 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg">
-                        Free Quote
-                    </a>
-                </div>
-            </div>
+      <div class="trust-bar">
+        <div class="trust-item">
+          <strong>CA Lic #1120387</strong>
+          <span>Active CSLB Contractor</span>
         </div>
-    </header>
-
-    <!-- ==================== HERO SECTION ==================== -->
-    <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-grid-pattern">
-        <!-- Subtle Radial Glow -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-white/5 rounded-full blur-3xl pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Hero Left Content -->
-                <div class="lg:col-span-7 text-center lg:text-left">
-                    <!-- Trust Badge -->
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/15 text-xs font-semibold tracking-wide text-concrete-200 mb-6">
-                        <i class="fa-solid fa-shield-halved text-emerald-400"></i>
-                        CA Licensed Contractor • Lic# 1120387
-                    </div>
-
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1] mb-6">
-                        Elevating Concrete &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-neutral-200 to-neutral-500">Retaining Wall</span> Standards
-                    </h1>
-
-                    <p class="text-lg sm:text-xl text-concrete-400 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
-                        Serving <strong class="text-white">Patterson, CA</strong> and the entire <strong class="text-white">San Francisco Bay Area</strong>. We engineer heavy-duty steel I-beam retaining walls, illuminated architectural stairs, custom driveways, and foundations built to last.
-                    </p>
-
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white text-concrete-950 font-bold text-base hover:bg-concrete-200 transition-all shadow-xl flex items-center justify-center gap-2">
-                            <span>Get a Free Quote</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                        <a href="tel:6692349473" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-concrete-800 border border-white/10 text-white font-bold text-base hover:bg-concrete-700 transition-all flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-phone text-concrete-400"></i>
-                            <span>Call 669-234-9473</span>
-                        </a>
-                    </div>
-
-                    <!-- Mini Stats -->
-                    <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-white/10 text-center lg:text-left">
-                        <div>
-                            <div class="text-2xl font-black text-white">5.0 ★</div>
-                            <div class="text-xs text-concrete-400 mt-1">Google Rated Quality</div>
-                        </div>
-                        <div>
-                            <div class="text-2xl font-black text-white">Bay Area</div>
-                            <div class="text-xs text-concrete-400 mt-1">&amp; Central Valley</div>
-                        </div>
-                        <div>
-                            <div class="text-2xl font-black text-white">Licensed</div>
-                            <div class="text-xs text-concrete-400 mt-1">CSLB #1120387</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hero Right Card (Featured Work Display) -->
-                <div class="lg:col-span-5">
-                    <div class="relative rounded-2xl overflow-hidden border border-white/15 bg-concrete-900 shadow-2xl p-2">
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden relative bg-concrete-800 flex items-center justify-center">
-                            <img src="IMG-20261221-WA0032.jpg" 
-                                 onerror="this.src='https://placehold.co/600x750/141414/a3a3a3?text=Structural+Retaining+Walls+%26+Stairs'" 
-                                 alt="Custom architectural concrete stairs and steel retaining wall by DB Concrete" 
-                                 class="w-full h-full object-cover opacity-95">
-                            
-                            <!-- Bottom Overlay Info -->
-                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/70 to-transparent p-6">
-                                <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Featured Specialty</span>
-                                <h3 class="text-xl font-bold text-white mt-1">Engineered Retaining Walls &amp; Architectural Steps</h3>
-                                <p class="text-sm text-concrete-300 mt-1">Galvanized steel H-beams, redwood lagging, drainage systems &amp; integrated LED step lighting.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+        <div class="trust-item">
+          <strong>Licensed, Bonded &amp; Insured</strong>
+          <span>Residential &amp; Commercial</span>
         </div>
-    </section>
-
-    <!-- ==================== SERVICES SECTION ==================== -->
-    <section id="services" class="py-20 lg:py-28 bg-concrete-900 border-y border-white/5">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-xs font-bold uppercase tracking-[0.25em] text-concrete-400">What We Build</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">Specialized Concrete &amp; Structural Services</h2>
-                <p class="text-concrete-400 mt-4 text-base sm:text-lg">
-                    We stay in constant communication with our customers until the job is done right—combining California engineering standards with clean, modern finishes.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Service 1 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-layer-group"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Steel &amp; Timber Retaining Walls</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        Heavy-duty galvanized steel I-beam / H-beam retaining walls with treated redwood lagging, proper hillside drainage, and concrete piers built for steep Bay Area slopes.
-                    </p>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-stairs"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Architectural Concrete Stairs</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        Custom poured concrete steps featuring recessed LED step lighting, modern cable railings, and smooth troweled or broom finishes for luxury curb appeal.
-                    </p>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-border-all"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Pavers, Patios &amp; Hardscaping</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        Precision interlocking paver patios, custom walkways, and backyard entertainment spaces engineered with compacted base rock and clean border restraints.
-                    </p>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-cubes"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Foundations &amp; Rebar Formwork</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        Structural concrete slabs, residential additions, ADU foundations, and reinforced steel rebar grids built strictly to California Building Code specifications.
-                    </p>
-                </div>
-
-                <!-- Service 5 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-road"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Driveways &amp; Flatwork</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        Durable concrete driveways, sidewalks, aprons, and decorative stamped or exposed aggregate finishes designed to withstand heavy daily use.
-                    </p>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="p-8 rounded-2xl bg-concrete-950 border border-white/10 hover:border-white/30 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-white text-xl mb-6 group-hover:bg-white group-hover:text-concrete-950 transition-colors">
-                        <i class="fa-solid fa-water"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Hillside Drainage &amp; Grading</h3>
-                    <p class="text-concrete-400 text-sm leading-relaxed">
-                        French drains, perforated drainage pipes behind retaining walls, and site grading solutions to protect your home's foundation from erosion and water damage.
-                    </p>
-                </div>
-            </div>
+        <div class="trust-item">
+          <strong>Mon–Sat: 7 AM – 7 PM</strong>
+          <span>Direct Owner Communication</span>
         </div>
-    </section>
-
-    <!-- ==================== RECENT PROJECTS GALLERY ==================== -->
-    <section id="projects" class="py-20 lg:py-28 bg-concrete-950">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-concrete-400">Proven Craftsmanship</span>
-                    <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Recent Field Projects</h2>
-                </div>
-                <p class="text-concrete-400 text-sm max-w-md">
-                    Real engineering, heavy-duty reinforcement, and clean finishing across residential and hillside properties in California.
-                </p>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Project Card 1 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="IMG-20261221-WA0033.jpg" onerror="this.src='https://placehold.co/600x450/27272a/e5e7eb?text=Steel+H-Beam+Retaining+Wall'" alt="Galvanized steel H-beam and redwood retaining wall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Hillside Stabilization</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Steel I-Beam &amp; Redwood Retaining Wall</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Deep concrete piers, galvanized steel posts, and full behind-wall drainage system.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 2 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="IMG-20261221-WA0035.jpg" onerror="this.src='https://placehold.co/600x450/1f2937/e5e7eb?text=Illuminated+Concrete+Stairs'" alt="Architectural concrete stairs with cable railing and LED lights" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Architectural Concrete</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Custom Concrete Steps &amp; Cable Railing</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Recessed step lighting, modern horizontal composite wall, and precision formwork.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 3 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="IMG-20261221-WA0045.jpg" onerror="this.src='https://placehold.co/600x450/3f3f46/e5e7eb?text=Curved+Formwork+%26+Rebar'" alt="Curved retaining wall formwork and rebar mat preparation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Structural Prep</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Curved Retaining Wall &amp; Rebar Engineering</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Full rebar mat reinforcement, precision leveling, and custom curved wood formwork.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 4 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="IMG-20261221-WA0049.jpg" onerror="this.src='https://placehold.co/600x450/1f2937/e5e7eb?text=Modern+Concrete+Patio+%26+Pergola'" alt="Completed modern concrete patio slab and cedar pergola" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Outdoor Living</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Modern Concrete Patio &amp; Cedar Pergola</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Architectural scored concrete slab paired with custom steel and redwood shade structure.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 5 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="IMG-20261221-WA0051.jpg" onerror="this.src='https://placehold.co/600x450/27272a/e5e7eb?text=Custom+Pergola+%26+Scored+Concrete'" alt="Scored concrete patio with modern horizontal wood privacy screen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Hardscaping</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Diamond-Scored Patio &amp; Privacy Screen</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Precision saw-cut geometric concrete design with integrated steel-framed wood fencing.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 6 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="1797367777883.jpg" onerror="this.src='https://placehold.co/600x450/3f3f46/e5e7eb?text=Outdoor+Kitchen+%26+Curved+Wall'" alt="Custom outdoor kitchen stone veneer and curved planter wall" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Custom Masonry</span>
-                        <h3 class="text-lg font-bold text-white mt-1">DB Concrete Field Build</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Precision concrete formwork, structural finishing, and lasting quality.</p>
-                    </div>
-                </div>
-
-                <!-- Project Card 7 -->
-                <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10 group">
-                    <div class="aspect-[4/3] overflow-hidden bg-concrete-800">
-                        <img src="1797367784265.jpg" onerror="this.src='https://placehold.co/600x450/1f2937/e5e7eb?text=Steel+Posts+%26+Rebar+Grid'" alt="Structural steel posts and rebar grid before concrete pour" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">In Progress</span>
-                        <h3 class="text-lg font-bold text-white mt-1">Structural Steel &amp; Concrete Prep</h3>
-                        <p class="text-xs text-concrete-400 mt-1">Pre-pour anchoring and tied reinforcement built to California standards.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Field Videos Section -->
-            <div class="mt-16">
-                <div class="mb-8">
-                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-concrete-400">In Action</span>
-                    <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Project Videos</h3>
-                </div>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10">
-                        <video controls playsinline preload="metadata" class="w-full aspect-[9/16] object-cover bg-black">
-                            <source src="VID-20261221-WA0038.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10">
-                        <video controls playsinline preload="metadata" class="w-full aspect-[9/16] object-cover bg-black">
-                            <source src="VID-20261221-WA0042.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10">
-                        <video controls playsinline preload="metadata" class="w-full aspect-[9/16] object-cover bg-black">
-                            <source src="VID-20261221-WA0048.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="rounded-2xl overflow-hidden bg-concrete-900 border border-white/10">
-                        <video controls playsinline preload="metadata" class="w-full aspect-[9/16] object-cover bg-black">
-                            <source src="VID-20261221-WA0050.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                </div>
-            </div>
+        <div class="trust-item">
+          <strong>(669) 234-9473</strong>
+          <span>Fast On-Site Estimates</span>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- ==================== GOOGLE MAPS SEO SERVICE AREAS ==================== -->
-    <section id="seo-areas" class="py-16 bg-concrete-900 border-y border-white/5">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="text-xs font-bold uppercase tracking-[0.25em] text-concrete-400">Local Coverage</span>
-            <h2 class="text-2xl sm:text-3xl font-black text-white mt-2 mb-4">Based in Patterson, CA — Serving the Entire Bay Area</h2>
-            <p class="text-concrete-400 text-sm max-w-2xl mx-auto mb-8">
-                Our strategic location allows us to mobilize quickly for residential and commercial concrete projects across Stanislaus County and the San Francisco Bay Area.
-            </p>
-            <div class="flex flex-wrap justify-center gap-2.5 max-w-4xl mx-auto">
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-white">Patterson, CA</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">San Jose</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Fremont</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Oakland</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">San Francisco</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Livermore</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Pleasanton</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Tracy</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Modesto</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Turlock</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Palo Alto</span>
-                <span class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-concrete-200">Mountain View</span>
-            </div>
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">What We Build</div>
+        <h2>Durable Concrete Solutions Built to Code</h2>
+        <p>From structural formwork and reinforced slabs to custom architectural finishes designed for California weather.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Driveways &amp; Flatwork</h3>
+          <p>Reinforced concrete driveways, walkways, broom finish, salt finish, and exposed aggregate built to resist cracking.</p>
         </div>
-    </section>
-
-    <!-- ==================== GOOGLE MAPS & CONTACT SECTION ==================== -->
-    <section id="contact" class="py-20 lg:py-28 bg-concrete-950">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-10">
-                
-                <!-- Contact Info & Google Map -->
-                <div class="lg:col-span-6 space-y-6">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-[0.25em] text-concrete-400">Contact Us</span>
-                        <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Better Yet, See Us In Person!</h2>
-                        <p class="text-concrete-400 mt-3 text-sm leading-relaxed">
-                            Reach out directly to Cesar Mora for a free on-site evaluation and transparent concrete estimate.
-                        </p>
-                    </div>
-
-                    <!-- NAP Card (Name, Address, Phone - Crucial for Google Maps SEO) -->
-                    <div class="p-6 rounded-2xl bg-concrete-900 border border-white/10 space-y-4">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white flex-shrink-0">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <div>
-                                <div class="text-sm font-bold text-white">DB CONCRETE Office</div>
-                                <div class="text-sm text-concrete-400">1340 Thoroughbred Street, Patterson, California 95363, United States</div>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white flex-shrink-0">
-                                <i class="fa-solid fa-user-tie"></i>
-                            </div>
-                            <div>
-                                <div class="text-sm font-bold text-white">Cesar Mora — Owner</div>
-                                <div class="text-sm text-concrete-400">
-                                    <a href="tel:6692349473" class="hover:text-white transition-colors">669-234-9473</a> • 
-                                    <a href="mailto:Cesar@db-concrete.com" class="hover:text-white transition-colors">Cesar@db-concrete.com</a>
-                                </div>
-                                <div class="text-xs font-semibold text-emerald-400 mt-1">California License #1120387</div>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white flex-shrink-0">
-                                <i class="fa-solid fa-clock"></i>
-                            </div>
-                            <div>
-                                <div class="text-sm font-bold text-white">Business Hours</div>
-                                <div class="text-sm text-concrete-400">Monday – Friday: 09:00 AM – 05:00 PM</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Embedded Google Maps iframe -->
-                    <div class="rounded-2xl overflow-hidden border border-white/15 h-72 bg-concrete-900 relative">
-                        <iframe 
-                            title="DB Concrete Location in Patterson CA"
-                            width="100%" 
-                            height="100%" 
-                            style="border:0; filter: grayscale(20%) contrast(105%);" 
-                            loading="lazy" 
-                            allowfullscreen 
-                            referrerpolicy="no-referrer-when-downgrade"
-                            src="https://maps.google.com/maps?q=1340%20Thoroughbred%20Street,%20Patterson,%20California%2095363&t=&z=14&ie=UTF8&iwloc=&output=embed">
-                        </iframe>
-                    </div>
-                </div>
-
-                <!-- Free Quote Form -->
-                <div class="lg:col-span-6">
-                    <div class="p-8 sm:p-10 rounded-2xl bg-concrete-900 border border-white/10 shadow-2xl h-full flex flex-col justify-center">
-                        <h3 class="text-2xl font-bold text-white mb-2">Request a Free Quote</h3>
-                        <p class="text-sm text-concrete-400 mb-6">Tell us about your retaining wall, stairs, driveway, or foundation project.</p>
-
-                        <form id="quoteForm" class="space-y-4">
-                            <div class="grid sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="name" class="block text-xs font-semibold text-concrete-300 mb-1.5">Full Name *</label>
-                                    <input type="text" id="name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-concrete-950 border border-white/10 text-white placeholder-concrete-500 text-sm focus:outline-none focus:border-white transition-colors">
-                                </div>
-                                <div>
-                                    <label for="phone" class="block text-xs font-semibold text-concrete-300 mb-1.5">Phone Number *</label>
-                                    <input type="tel" id="phone" required placeholder="(669) 000-0000" class="w-full px-4 py-3 rounded-xl bg-concrete-950 border border-white/10 text-white placeholder-concrete-500 text-sm focus:outline-none focus:border-white transition-colors">
-                                </div>
-                            </div>
-
-                            <div class="grid sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="city" class="block text-xs font-semibold text-concrete-300 mb-1.5">Project City *</label>
-                                    <input type="text" id="city" required placeholder="e.g., Patterson or San Jose" class="w-full px-4 py-3 rounded-xl bg-concrete-950 border border-white/10 text-white placeholder-concrete-500 text-sm focus:outline-none focus:border-white transition-colors">
-                                </div>
-                                <div>
-                                    <label for="service" class="block text-xs font-semibold text-concrete-300 mb-1.5">Service Needed</label>
-                                    <select id="service" class="w-full px-4 py-3 rounded-xl bg-concrete-950 border border-white/10 text-white text-sm focus:outline-none focus:border-white transition-colors">
-                                        <option value="Retaining Wall">Retaining Wall (Steel / Timber / Concrete)</option>
-                                        <option value="Concrete Stairs">Custom Concrete Stairs</option>
-                                        <option value="Driveway / Patio">Driveway / Patio / Pavers</option>
-                                        <option value="Foundation / Slab">Foundation / Structural Slab</option>
-                                        <option value="Other">Other Concrete Project</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="message" class="block text-xs font-semibold text-concrete-300 mb-1.5">Project Details</label>
-                                <textarea id="message" rows="4" placeholder="Approximate dimensions, hillside slope, timeline, or questions..." class="w-full px-4 py-3 rounded-xl bg-concrete-950 border border-white/10 text-white placeholder-concrete-500 text-sm focus:outline-none focus:border-white transition-colors resize-none"></textarea>
-                            </div>
-
-                            <button type="submit" class="w-full py-4 rounded-xl bg-white text-concrete-950 font-bold text-base hover:bg-concrete-200 transition-all shadow-lg flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-paper-plane"></i>
-                                <span>Send Quote Request</span>
-                            </button>
-                        </form>
-
-                        <!-- Confirmation Toast Box (No alert()) -->
-                        <div id="formSuccess" class="hidden mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm font-medium text-center">
-                            <i class="fa-solid fa-circle-check mr-2"></i>
-                            Thank you! Your request has been prepared. Cesar Mora will contact you shortly at your provided phone number.
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+        <div class="card">
+          <h3>Architectural Stairs &amp; Walls</h3>
+          <p>Custom concrete steps, floating stairs with LED integration, retaining walls, and cable-railing ready structures.</p>
         </div>
-    </section>
-
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="bg-concrete-950 border-t border-white/10 py-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-concrete-400">
-            <div>
-                © 2026 <strong class="text-white">DB CONCRETE</strong>. All Rights Reserved. California Lic# 1120387.
-            </div>
-            <div class="flex items-center gap-6">
-                <a href="tel:6692349473" class="hover:text-white transition-colors">669-234-9473</a>
-                <a href="mailto:Cesar@db-concrete.com" class="hover:text-white transition-colors">Cesar@db-concrete.com</a>
-                <span>Patterson, CA</span>
-            </div>
+        <div class="card">
+          <h3>Slabs, Formwork &amp; Foundations</h3>
+          <p>Commercial and residential slabs, ADU foundations, patios, and precision grading with rebar reinforcement.</p>
         </div>
-    </footer>
+        <div class="card">
+          <h3>Outdoor Kitchens &amp; Patios</h3>
+          <p>Stamped concrete patios, custom outdoor kitchens, fire pit pads, pergolas, and complete backyard transformations.</p>
+        </div>
+        <div class="card">
+          <h3>Stamped &amp; Decorative Concrete</h3>
+          <p>Modern textures, integral color pours, saw-cut geometric patterns, and sealed finishes for high curb appeal.</p>
+        </div>
+        <div class="card">
+          <h3>Demolition &amp; Replacement</h3>
+          <p>Safe removal of damaged concrete, base preparation, compaction, and clean job-site turnaround.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Interactive Script -->
-    <script>
-        document.getElementById('quoteForm').addEventListener('submit', function(event) {
-            event.preventDefault();
-            const successBox = document.getElementById('formSuccess');
-            successBox.classList.remove('hidden');
-            this.reset();
-            setTimeout(() => {
-                successBox.classList.add('hidden');
-            }, 6000);
+  <!-- Interactive Concrete Calculator -->
+  <section id="calculator" style="background: rgba(19, 26, 34, 0.45); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Quick Estimator</div>
+        <h2>Concrete Calculator</h2>
+        <p>Enter your approximate project dimensions in feet to calculate square footage and cubic yards, then send it straight to WhatsApp for an exact quote.</p>
+      </div>
+
+      <div class="calc-wrap">
+        <div class="form-grid">
+          <div class="field full">
+            <label for="projectType">Project Type</label>
+            <select id="projectType">
+              <option value="Driveway">Driveway</option>
+              <option value="Patio / Backyard">Patio / Backyard</option>
+              <option value="Slab / Foundation">Slab / Foundation</option>
+              <option value="Retaining Wall / Stairs">Retaining Wall / Stairs</option>
+              <option value="Stamped Concrete">Stamped Concrete</option>
+              <option value="Outdoor Kitchen">Outdoor Kitchen</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lengthFt">Length (feet)</label>
+            <input type="number" id="lengthFt" value="20" min="1" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="widthFt">Width (feet)</label>
+            <input type="number" id="widthFt" value="15" min="1" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="thicknessIn">Thickness (inches)</label>
+            <select id="thicknessIn">
+              <option value="4" selected>4" (Standard Patio / Walkway)</option>
+              <option value="5">5" (Heavy Duty Driveway)</option>
+              <option value="6">6" (Commercial / Structural Slab)</option>
+              <option value="8">8" (Extra Heavy Load)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cityInput">Your City</label>
+            <input type="text" id="cityInput" placeholder="e.g. San Jose, Patterson" />
+          </div>
+        </div>
+
+        <div class="calc-result">
+          <div>
+            <div class="eyebrow" style="margin-bottom: 12px;">Estimated Volume</div>
+            <div class="metrics">
+              <div class="metric">
+                <span>Area</span>
+                <strong id="outSqFt">300 sq ft</strong>
+              </div>
+              <div class="metric">
+                <span>Concrete (+10% waste)</span>
+                <strong id="outCuYd">4.1 cu yd</strong>
+              </div>
+            </div>
+          </div>
+          <p class="calc-note">Calculation includes a standard 10% overage allowance. Final pricing depends on grading, rebar, access, and finish.</p>
+          <button type="button" id="sendWaBtn" class="btn btn-wa" style="width: 100%;">
+            Send Estimate to WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Gallery -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Real Job-Site Photos</div>
+        <h2>Recent Work Portfolio</h2>
+        <p>Filter by category to explore our real concrete builds across California.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="architectural">Architectural &amp; Stairs</button>
+        <button class="filter-btn" data-filter="slabs">Slabs &amp; Formwork</button>
+        <button class="filter-btn" data-filter="outdoor">Outdoor Living &amp; Walls</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-cat="architectural">
+          <img src="283765.jpg" alt="Illuminated Concrete Stairs with Cable Railing" loading="lazy" />
+          <div class="gallery-cap">Architectural Stairs &amp; Cable Railing</div>
+        </div>
+        <div class="gallery-item" data-cat="architectural">
+          <img src="283771.jpg" alt="DB Concrete Project 283771" loading="lazy" />
+          <div class="gallery-cap">Custom Concrete Finish</div>
+        </div>
+        <div class="gallery-item" data-cat="outdoor">
+          <img src="283772.jpg" alt="DB Concrete Project 283772" loading="lazy" />
+          <div class="gallery-cap">Outdoor Living Construction</div>
+        </div>
+        <div class="gallery-item" data-cat="slabs">
+          <img src="283775.jpg" alt="DB Concrete Project 283775" loading="lazy" />
+          <div class="gallery-cap">Concrete Pour &amp; Flatwork</div>
+        </div>
+        <div class="gallery-item" data-cat="slabs">
+          <img src="IMG-20261221-WA0032.jpg" alt="DB Concrete Work WA0032" loading="lazy" />
+          <div class="gallery-cap">Site Prep &amp; Formwork</div>
+        </div>
+        <div class="gallery-item" data-cat="slabs">
+          <img src="IMG-20261221-WA0033.jpg" alt="DB Concrete Work WA0033" loading="lazy" />
+          <div class="gallery-cap">Structural Slab Finish</div>
+        </div>
+        <div class="gallery-item" data-cat="outdoor">
+          <img src="IMG-20261221-WA0035.jpg" alt="DB Concrete Work WA0035" loading="lazy" />
+          <div class="gallery-cap">Retaining Wall &amp; Hardscape</div>
+        </div>
+        <div class="gallery-item" data-cat="outdoor">
+          <img src="IMG-20261221-WA0045.jpg" alt="DB Concrete Work WA0045" loading="lazy" />
+          <div class="gallery-cap">Backyard Patio &amp; Outdoor Space</div>
+        </div>
+        <div class="gallery-item" data-cat="architectural">
+          <img src="IMG-20261221-WA0049.jpg" alt="DB Concrete Work WA0049" loading="lazy" />
+          <div class="gallery-cap">Architectural Concrete Detail</div>
+        </div>
+        <div class="gallery-item" data-cat="outdoor">
+          <img src="IMG-20261221-WA0051.jpg" alt="DB Concrete Work WA0051" loading="lazy" />
+          <div class="gallery-cap">Custom Outdoor Build</div>
+        </div>
+        <div class="gallery-item" data-cat="slabs">
+          <img src="1797367777883.jpg" alt="DB Concrete Project 1" loading="lazy" />
+          <div class="gallery-cap">Precision Concrete Work</div>
+        </div>
+        <div class="gallery-item" data-cat="architectural">
+          <img src="1797367784265.jpg" alt="DB Concrete Project 2" loading="lazy" />
+          <div class="gallery-cap">Exterior Concrete &amp; Structure</div>
+        </div>
+      </div>
+
+      <!-- Videos -->
+      <div class="video-grid">
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="video_1.mp4" type="video/mp4" />
+          </video>
+          <div>On-Site Concrete Project Reel #1</div>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="video_2.mp4" type="video/mp4" />
+          </video>
+          <div>On-Site Concrete Project Reel #2</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section id="areas" style="padding-top: 24px;">
+    <div class="container">
+      <div class="areas-box">
+        <div>
+          <div class="eyebrow">Local Service Coverage</div>
+          <h2 style="margin-bottom: 10px;">Serving San Jose, Patterson &amp; the Bay Area</h2>
+          <p style="color: var(--muted);">Based at <strong style="color: var(--text);">1340 Thoroughbred Street, Patterson, CA 95363</strong>, we mobilize across Santa Clara County, Stanislaus County, and the East Bay.</p>
+          <div class="tags">
+            <span class="tag">San Jose, CA</span>
+            <span class="tag">Patterson, CA</span>
+            <span class="tag">Tracy, CA</span>
+            <span class="tag">Modesto, CA</span>
+            <span class="tag">Livermore, CA</span>
+            <span class="tag">Santa Clara, CA</span>
+            <span class="tag">Sunnyvale, CA</span>
+            <span class="tag">Bay Area</span>
+            <span class="tag">Central Valley</span>
+          </div>
+        </div>
+        <div class="card" style="text-align: center;">
+          <div class="eyebrow">Ready to Start?</div>
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Get a Free Estimate</h3>
+          <p style="margin-bottom: 18px;">Mon–Sat: 7:00 AM – 7:00 PM<br />CA Lic #1120387</p>
+          <a href="tel:6692349473" class="btn btn-primary" style="width: 100%; margin-bottom: 10px;">Call (669) 234-9473</a>
+          <a href="https://wa.me/16692349473" target="_blank" rel="noopener" class="btn btn-wa" style="width: 100%;">Message on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <strong style="color: var(--text);">DB Concrete</strong> &mdash; Elevating Construction Standards<br />
+        1340 Thoroughbred Street, Patterson, CA 95363 &bull; CA Lic #1120387
+      </div>
+      <div>
+        &copy; <span id="year"></span> DB Concrete. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bar">
+    <a href="tel:6692349473" class="btn btn-primary">Call Now</a>
+    <a href="https://wa.me/16692349473?text=Hi%20DB%20Concrete%2C%20I%20would%20like%20a%20free%20quote." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Quote</a>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Project Preview" />
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Concrete Calculator
+    const projectType = document.getElementById('projectType');
+    const lengthFt = document.getElementById('lengthFt');
+    const widthFt = document.getElementById('widthFt');
+    const thicknessIn = document.getElementById('thicknessIn');
+    const cityInput = document.getElementById('cityInput');
+    const outSqFt = document.getElementById('outSqFt');
+    const outCuYd = document.getElementById('outCuYd');
+    const sendWaBtn = document.getElementById('sendWaBtn');
+
+    function calcConcrete() {
+      const l = parseFloat(lengthFt.value) || 0;
+      const w = parseFloat(widthFt.value) || 0;
+      const t = parseFloat(thicknessIn.value) || 4;
+      const sqft = l * w;
+      const cuYd = ((sqft * (t / 12)) / 27) * 1.10; // +10% waste
+      outSqFt.textContent = `${Math.round(sqft).toLocaleString()} sq ft`;
+      outCuYd.textContent = `${cuYd.toFixed(1)} cu yd`;
+      return { sqft: Math.round(sqft), cuYd: cuYd.toFixed(1), l, w, t };
+    }
+
+    [lengthFt, widthFt, thicknessIn].forEach(el => el.addEventListener('input', calcConcrete));
+    calcConcrete();
+
+    sendWaBtn.addEventListener('click', () => {
+      const data = calcConcrete();
+      const city = cityInput.value.trim() || 'Not specified';
+      const msg = `Hi DB Concrete! I used your website calculator and would like a free estimate:\n\n• Project: ${projectType.value}\n• Dimensions: ${data.l} ft x ${data.w} ft (${data.t}" thick)\n• Area: ${data.sqft} sq ft\n• Est. Volume (+10%): ${data.cuYd} cu yd\n• City: ${city}`;
+      const url = `https://wa.me/16692349473?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+
+    // Gallery Filters
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.dataset.cat === filter) {
+            item.classList.remove('hide');
+          } else {
+            item.classList.add('hide');
+          }
         });
-    </script>
+      });
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+  </script>
 </body>
 </html>
-```
